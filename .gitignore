@@ -1,0 +1,21 @@
+# Ignore everything in root by default
+/*
+
+# Allowlisted files and folders for GitHub Pages
+!.gitignore
+!.nojekyll
+!robots.txt
+!index.html
+!research.html
+!people.html
+!publications.html
+!news.html
+!gallery.html
+!assets/
+!images/
+!photos/
+!pubs/
+
+# Ignore OS metadata files anywhere
+.DS_Store
+Thumbs.db

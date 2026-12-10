@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /crowdquake/
+Disallow: /ndmi/
+Disallow: /new_index/
+
